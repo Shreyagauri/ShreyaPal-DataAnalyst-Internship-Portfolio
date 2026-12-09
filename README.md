@@ -2,55 +2,64 @@
 Data Analytics Internship Portfolio - ApexPlanet Software Pvt.Ltd
 # Data Analytics Internship Portfolio
 
-**Name:** Shreya Pal  
-**Organization:** ApexPlanet Software Pvt. Ltd.  
-**Domain:** Data Analytics  
-**Internship:** Task 1 – Task 5
+\<p align="center">   \<h2>Shreya Pal\</h2>   \<b>Data Analytics Intern | Python | SQL | Data Visualization\</b> \</p>
 
-## About This Portfolio
+Welcome to my **Data Analytics Internship Portfolio**, showcasing my practical learning and project work completed during my internship at **ApexPlanet Software Pvt. Ltd.**
 
-Welcome to my Data Analytics Internship Portfolio!
+## About Me
 
-This repository showcases my learning journey, practical assignments, projects, and technical skills developed during my internship at ApexPlanet Software Pvt. Ltd.
+I am an aspiring Data Analyst interested in transforming raw data into meaningful insights. Through this internship, I gained practical experience in data cleaning, exploratory data analysis, SQL, customer segmentation, visualization, and statistical analysis.
 
-## Internship Tasks
+## Internship Projects
 
-All four completed task folders are available in my main internship repository:
+All four tasks are available in my main internship repository.
 
-**[View All Internship Tasks on GitHub](https://github.com/Shreyagauri/apexplanet_Internship)**
+[**View Complete Internship Projects**](https://github.com/Shreyagauri/apexplanet_Internship)
 
-- **Task 1 – Data Cleaning and Preparation:** Sales dataset cleaning using Python.
-- **Task 2 – EDA and Business Intelligence:** Exploratory data analysis and business insights.
-- **Task 3 – Deep-Dive Analysis and Interactive Dashboard:** Customer analysis and dashboard development.
-- **Task 4 – Data Storytelling and Statistical Validation:** Sales analysis, visualization, and hypothesis testing.
-
-## Technical Skills
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- SQL
-- Data Visualization
-- Statistical Analysis
-- Hypothesis Testing
-- Git and GitHub
+| Task   | Project                                      | Skills                              |
+| ------ | -------------------------------------------- | ----------------------------------- |
+| Task 1 | Data Cleaning and Preparation                | Python, Pandas, NumPy               |
+| Task 2 | EDA and Business Intelligence                | Python, SQL, Visualization          |
+| Task 3 | Deep-Dive Analysis and Interactive Dashboard | RFM Analysis, Customer Segmentation |
+| Task 4 | Data Storytelling and Statistical Validation | Hypothesis Testing, SciPy           |
 
 ## Key Learnings
 
-- Working with real-world datasets.
-- Identifying patterns and trends in business data.
-- Performing statistical analysis.
-- Creating meaningful visualizations.
-- Communicating insights through data storytelling.
-- Organizing and presenting projects professionally.
+Read my detailed internship learning summary:
+
+[**View Key Learnings**](Key_Learnings.md)
+
+## Final Presentation
+
+[**View Internship Task 4 Presentation**](Presentation/Final_Internship_Presentation.pptx)
+
+## Technical Skills
+
+- **Programming:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib, SciPy
+- **Database:** SQL, MySQL
+- **Analytics:** Data Cleaning, EDA, Statistical Analysis
+- **Visualization:** Charts, Graphs, Dashboards
+- **Statistics:** Hypothesis Testing, P-value, Confidence Interval
+- **Tools:** Jupyter Notebook, Git, GitHub
+
+## Internship Highlights
+
+- Analyzed sales datasets and identified business trends.
+- Performed data cleaning and exploratory analysis.
+- Used SQL for data analysis.
+- Applied RFM analysis for customer segmentation.
+- Performed hypothesis testing using Welch's t-test.
+- Presented findings through data storytelling.
 
 ## Acknowledgement
 
-I sincerely thank ApexPlanet Software Pvt. Ltd. for providing me with this internship opportunity and helping me improve my practical data analytics skills.
+I sincerely thank **ApexPlanet Software Pvt. Ltd.** for providing me with this internship opportunity and helping me strengthen my practical data analytics skills.
 
 ---
 
-**Thank you for visiting my portfolio!**
+**Created by Shreya Pal**
+
+*Aspiring Data Analyst | Always Learning and Growing*
+
+
